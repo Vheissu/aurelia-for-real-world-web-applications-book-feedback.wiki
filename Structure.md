@@ -290,10 +290,10 @@
         Webpack
 
 ## Chapter 16: Migrating
-  Introduction
-  From Angular 1
-  From Angular 2
-  From Durandal
+    Introduction
+        From Angular 1
+        From Angular 2
+        From Durandal
 
 ## Chapter 17: Testing
   Introduction
