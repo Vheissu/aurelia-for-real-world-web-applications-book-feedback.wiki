@@ -1,17 +1,17 @@
 Chapter 01: Introduction
-    Book Status
-    Who Is This Book For?
-    What Is Aurelia?
-    Why Aurelia?
-        Standards Based
-        No Lockin
-        Speed & Performance
-        Commercial Backing
-        Low Learning Curve
-        Dependency Free
-        Built For Testing
-    Code Examples On Github
-    What Will I Learn In This Book?
+    - Book Status
+    - Who Is This Book For?
+    - What Is Aurelia?
+    - Why Aurelia?
+        - Standards Based
+        - No Lockin
+        - Speed & Performance
+        - Commercial Backing
+        - Low Learning Curve
+        - Dependency Free
+        - Built For Testing
+    - Code Examples On Github
+    - What Will I Learn In This Book?
 
 Chapter 02: Getting Started With Aurelia
     Prepare Your Development Environment
