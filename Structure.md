@@ -13,7 +13,7 @@
     * Code Examples On Github
     * What Will I Learn In This Book?
 
-Chapter 02: Getting Started With Aurelia
+## Chapter 02: Getting Started With Aurelia
     Prepare Your Development Environment
         Working With A Transpiler
         Installing Node.js
@@ -46,7 +46,7 @@ Chapter 02: Getting Started With Aurelia
         Working With CSS
     Setting Up Aurelia From Scratch
 
-Chapter 03: Crash Course In Aurelia
+## Chapter 03: Crash Course In Aurelia
     Conventions
         Binding With @bindable
             With Default Conventions
@@ -73,14 +73,14 @@ Chapter 03: Crash Course In Aurelia
             Creating A Feature Module
     Importing & Loading Components
 
-Chapter 04: Structuring Your Aurelia Applications
+## Chapter 04: Structuring Your Aurelia Applications
     Common Components Of An Aurelia Application
     Strategy #1
     Strategy #2
     Strategy #3
     Strategy #4
 
-Chapter 05: Templating
+## Chapter 05: Templating
     String Interpolation
         Displaying Basic Values
         Conditional String Value
@@ -115,7 +115,7 @@ Chapter 05: Templating
             Object Parameters
             Using fromView
 
-Chapter 06: Binding
+## Chapter 06: Binding
      Introduction
      Binding Syntax
         String Interpolation
@@ -156,7 +156,7 @@ Chapter 06: Binding
         Binding To textcontent On An Element
         One Way Binding
 
-Chapter 07: Custom Attributes & Custom Elements
+## Chapter 07: Custom Attributes & Custom Elements
     Introduction
     Custom Attributes
         Convention Based Custom Attribute
@@ -171,7 +171,7 @@ Chapter 07: Custom Attributes & Custom Elements
         Custom Element With Properties
         Custom Element Usage Examples
 
-Chapter 08: Events
+## Chapter 08: Events
     User Input Events
         The $event Object
     Using addEventListener/removeEventListener
@@ -180,7 +180,7 @@ Chapter 08: Events
         Subscribing To Events
     Lifecycle events
 
-Chapter 09: Forms
+## Chapter 09: Forms
     Binding To Form Elements
         Checkboxes
             Binding With Strings
@@ -204,7 +204,7 @@ Chapter 09: Forms
         Working With Validation Libraries
             Validate.js
 
-Chapter 10: Routing
+## Chapter 10: Routing
     Introduction
     Setup and Configuration
         Routing Patterns
@@ -247,7 +247,7 @@ Chapter 10: Routing
         Redirecting From Within A Viewmodel
         Getting The Current Route
 
-Chapter 11: Dependency Injection (DI)
+## Chapter 11: Dependency Injection (DI)
     Introduction
     Injecting Dependencies
         Using The `@inject` Decorator
@@ -259,12 +259,12 @@ Chapter 11: Dependency Injection (DI)
         Creating A Custom Resolver
     Recipes
 
-Chapter 12: HTTP & Fetch Clients
+## Chapter 12: HTTP & Fetch Clients
     Introduction
     HTTP Client
     Fetch Client
 
-Chapter 13: Integrations & Libraries
+## Chapter 13: Integrations & Libraries
     Introduction
     Bootstrap
     jQuery
@@ -273,13 +273,13 @@ Chapter 13: Integrations & Libraries
     KnockoutJS
     Google Polymer
 
-Chapter 14: Working With Animations
+## Chapter 14: Working With Animations
     Introduction
     Animation Interface
     Opt-In Animations
     Animator CSS Plugin
 
-Chapter 15: Bundling & Exporting
+## Chapter 15: Bundling & Exporting
   Introduction
 	Bundling
         Jspm/System.js
@@ -289,13 +289,13 @@ Chapter 15: Bundling & Exporting
         Jspm/System.js
         Webpack
 
-Chapter 16: Migrating
+## Chapter 16: Migrating
   Introduction
   From Angular 1
   From Angular 2
   From Durandal
 
-Chapter 17: Testing
+## Chapter 17: Testing
   Introduction
   What Is Jasmine?
   Test Driven Development (TDD)
@@ -305,3 +305,9 @@ Chapter 17: Testing
   Testing Custom Elements
   Testing Events
   Wallaby.js
+
+## Chapter 18: Example Applications
+* Markdown Editor Application
+* * What you will learn
+* * Requirements
+* Twitter Client Application
