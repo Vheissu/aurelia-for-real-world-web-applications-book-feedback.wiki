@@ -1,17 +1,17 @@
 ## Chapter 01: Introduction
-    * Book Status
-    * Who Is This Book For?
-    * What Is Aurelia?
-    * Why Aurelia?
-        * Standards Based
-        * No Lockin
-        * Speed & Performance
-        * Commercial Backing
-        * Low Learning Curve
-        * Dependency Free
-        * Built For Testing
-    * Code Examples On Github
-    * What Will I Learn In This Book?
+    Book Status
+    Who Is This Book For?
+    What Is Aurelia?
+    Why Aurelia?
+        Standards Based
+        No Lockin
+        Speed & Performance
+        Commercial Backing
+        Low Learning Curve
+        Dependency Free
+        Built For Testing
+    Code Examples On Github
+    What Will I Learn In This Book?
 
 ## Chapter 02: Getting Started With Aurelia
     Prepare Your Development Environment
@@ -307,7 +307,18 @@
   Wallaby.js
 
 ## Chapter 18: Example Applications
-* Markdown Editor Application
-* * What you will learn
-* * Requirements
-* Twitter Client Application
+Markdown Editor Application
+  What you will learn
+  Requirements
+Twitter Client Application
+  What you will learn
+  Requirements
+Chat App Applications
+  What you will learn
+  Requirements
+Customer Management Application
+  What you will learn
+  Requirements
+Quiz Application
+  What you will learn
+  Requirements
