@@ -280,7 +280,7 @@
     Animator CSS Plugin
 
 ## Chapter 15: Bundling & Exporting
-  Introduction
+    Introduction
 	Bundling
         Jspm/System.js
         Webpack
@@ -296,29 +296,29 @@
         From Durandal
 
 ## Chapter 17: Testing
-  Introduction
-  What Is Jasmine?
-  Test Driven Development (TDD)
-  Best Practices
-  Mocking/Stubbing
-  Testing Viewmodels
-  Testing Custom Elements
-  Testing Events
-  Wallaby.js
+    Introduction
+        What Is Jasmine?
+        Test Driven Development (TDD)
+        Best Practices
+        Mocking/Stubbing
+        Testing Viewmodels
+        Testing Custom Elements
+        Testing Events
+        Wallaby.js
 
 ## Chapter 18: Example Applications
-Markdown Editor Application
-  What you will learn
-  Requirements
-Twitter Client Application
-  What you will learn
-  Requirements
-Chat App Applications
-  What you will learn
-  Requirements
-Customer Management Application
-  What you will learn
-  Requirements
-Quiz Application
-  What you will learn
-  Requirements
+    Markdown Editor Application
+        What you will learn
+        Requirements
+    Twitter Client Application
+        What you will learn
+        Requirements
+    Chat App Applications
+        What you will learn
+        Requirements
+    Customer Management Application
+        What you will learn
+        Requirements
+    Quiz Application
+        What you will learn
+        Requirements
