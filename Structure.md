@@ -322,3 +322,12 @@
     Quiz Application
         What you will learn
         Requirements
+
+## Chapter 19: FAQ's & Recipes
+    Introduction
+    FAQ's
+        Setup & Installation
+        Dependencies
+        Routing
+        Templating
+        Fetch & HTTP Clients
