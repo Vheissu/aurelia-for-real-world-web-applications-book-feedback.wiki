@@ -193,6 +193,7 @@
                 Binding With Strings
                 Binding With Objects
             Multiple Select Elements
+        File Input
         Textarea
         Contenteditable
     Form Strategies
