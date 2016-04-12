@@ -323,6 +323,9 @@
     Quiz Application
         What you will learn
         Requirements
+    Aurelia Forum
+        What you will learn
+        Requirements
 
 ## Chapter 19: FAQ's & Recipes
     Introduction
